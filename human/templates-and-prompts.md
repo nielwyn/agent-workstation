@@ -19,4 +19,4 @@ The files in `agent/templates/` and `agent/prompts/`. Agents use them automatica
 | `review.md` | A careful code review where every finding has to be backed by something it ran or by a concrete risk | *"Review this diff using the workstation review prompt"* |
 | `debug.md` | Debugging in a fixed order: reproduce, narrow down, explain, fix the cause, prove it, prevent it | *"Debug this using the workstation debug prompt"* |
 
-Coding agents also run `review.md` on their own changes before reporting.
+Coding agents also run `review.md` on their own changes before reporting, when the change is more than a few lines.

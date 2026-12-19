@@ -36,6 +36,7 @@ If you don't name one, the agent works out the mode from your request.
 | [`go.md`](go.md) | Go-specific defaults |
 | [`templates-and-prompts.md`](templates-and-prompts.md) | The fill-in templates and reusable prompts, and when to use each |
 | [`maintaining.md`](maintaining.md) | How to keep the workstation improving |
+| [`saving-tokens.md`](saving-tokens.md) | How to stretch a limited plan without hurting results |
 
 ## Three rules of the workstation
 1. **No projects inside it.** Your plans and notes live in each project's own folder.

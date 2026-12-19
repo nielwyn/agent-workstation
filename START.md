@@ -11,7 +11,7 @@ You were pointed to this workstation (WS = the directory containing this file) t
    - If you can't tell which mode applies, ask the user in one line.
 3. If the target project uses a stack that has a file in WS/agent/stacks/, read that file too. Current stack files: go.md.
 4. Open templates (WS/agent/templates/) and prompts (WS/agent/prompts/) only when the step you're on needs them. Don't preload them.
-5. Read WS/agent/guardrails/corrections.md and apply any entry whose scope matches this session.
+5. Read WS/agent/guardrails/corrections.md and apply any entry whose scope matches this session. Never read corrections-archive.md.
 6. In your first reply, confirm in one line: "Workstation loaded: core + <modes> [+ stacks]."
 </load_order>
 

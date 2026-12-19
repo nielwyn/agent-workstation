@@ -22,11 +22,11 @@
 "Done" means you showed it works, not that you said so.
 - Run the project's relevant checks (tests, lint, type check, build), and report the exact commands and their results. If a check can't run, say why.
 - For a behavior change or a bug fix, reproduce the old behavior first when you can, then show the new behavior. Run the real program (CLI, server, or the UI through browser automation or DevTools) rather than reasoning about it.
-- Add or update a test that fails without your change and passes with it. If the area has no test setup, say so.
+- For behavior changes and bug fixes, add or update a test that fails without your change and passes with it. If the area has no test setup, say so.
 - Prefer the project's existing verification scripts, drivers, fixtures and feature maps over new throwaway scripts.
 - Show evidence: excerpts of command output, logs, screenshots or traces. For stateful logic, list the states and transitions.
 - Say what is still unverified: performance, concurrency, other platforms, edge cases, production data. Passing tests show it works. They don't show that it is fast or well designed.
-- Review your own diff before reporting. Use WS/agent/prompts/review.md.
+- Review your own diff before reporting. For changes beyond a few lines, use WS/agent/prompts/review.md.
 </verification>
 
 <review_others>Each point in a code review must either be backed by something you ran (a test, a repro or a checker) or name one concrete risk, with evidence and a location. Leave out speculative concerns that have neither.</review_others>

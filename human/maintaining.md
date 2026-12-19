@@ -14,6 +14,7 @@ Agents write to two log files. Reviewing them is how the workstation gets better
    - **Only one project has the problem** → fix it *in that project*: a lint rule, a type, a test, or a line in its AGENTS.md.
    - **It keeps happening across projects** → change the matching rule here. Ask an agent: *"Update the workstation: apply open corrections in agent/guardrails/corrections.md."* It will edit the `agent/` file **and** its `human/` twin.
    - **It was a one-off** → set the status to `won't fix`.
+   - Then **move the finished entry to `corrections-archive.md`**. Agents read `corrections.md` every session, so keeping it short saves tokens.
 3. Open `workflow-ideas.md`, apply the good ideas the same way, and delete the ones you've applied.
 
 ## Rule of thumb
